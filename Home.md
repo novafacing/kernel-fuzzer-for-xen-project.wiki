@@ -14,7 +14,7 @@ can learn to use KF/x no matter what host operating system or hardware you have.
 The starter tutorials use tiny binaries to demonstrate how things are done without
 letting build systems or complicated configuration get in the way. 
 
-1. [Install KF/x](./Installing-KFx-In-Virtualbox.md)
+1. [Install KF/x](Installing-KFx-In-Virtualbox)
 2. [Creating a Linux Guest](./Creating-A-Linux-Guest.md)
 3. [Harnessing a Linux Program](./Harnessing-A-Linux-Binary.md)
 4. [Fuzzing a Linux Program](./Fuzzing-A-Linux-Binary.md)
