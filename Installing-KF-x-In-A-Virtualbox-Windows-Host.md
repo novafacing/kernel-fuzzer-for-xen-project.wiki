@@ -1,5 +1,3 @@
-# Installing KF/x in VirtualBox on Windows Hosts
-
 This section walks through installation of Ubuntu in a VM and installation of KF/x on
 Ubuntu in that VM for Windows host machines.
 
