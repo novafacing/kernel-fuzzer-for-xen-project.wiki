@@ -1,5 +1,3 @@
-# Installing KF/x in VirtualBox on Linux Hosts
-
 This section walks through installation of Ubuntu in a VM and installation of KF/x on
 Ubuntu in that VM for Linux host machines. These instructions are tested on a Ubuntu
 22.04 host machine as well as a Fedora 37 host machine, but should work with few
