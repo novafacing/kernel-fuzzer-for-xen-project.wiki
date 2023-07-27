@@ -14,6 +14,7 @@ can learn to use KF/x no matter what host operating system or hardware you have.
 The starter tutorials use tiny binaries to demonstrate how things are done without
 letting build systems or complicated configuration get in the way. 
 
+<<<<<<< HEAD
 1. [Install KF/x](Installing-KFx-In-Virtualbox)
 2. [Creating a Linux Guest](./Creating-A-Linux-Guest.md)
 3. [Harnessing a Linux Program](./Harnessing-A-Linux-Binary.md)
@@ -24,6 +25,18 @@ letting build systems or complicated configuration get in the way.
 8. [Fuzzing a Windows Program](./Fuzzing-A-Windows-Program.md)
 9. [Harnessing a Windows Kernel Driver](./Harnessing-A-Windows-Kernel-Driver.md)
 10. [Fuzzing a Windows Kernel Driver](./Fuzzing-A-Windows-Kernel-Driver.md)
+=======
+1. [Install KF/x](./Installing-KFx-In-Virtualbox)
+2. [Creating a Linux Guest](./Creating-A-Linux-Guest)
+3. [Harnessing a Linux Program](./Harnessing-A-Linux-Binary)
+4. [Fuzzing a Linux Program](./Fuzzing-A-Linux-Binary)
+5. [Harnessing a Linux Kernel Module](./Harnessing-A-Linux-Kernel-Module)
+6. [Creating a Windows Guest](./Creating-A-Windows-Guest)
+7. [Harnessing a Windows Program](./Harnessing-A-Windows-Binary)
+8. [Fuzzing a Windows Program](./Fuzzing-A-Windows-Program)
+9. [Harnessing a Windows Kernel Driver](./Harnessing-A-Windows-Kernel-Driver)
+10. [Fuzzing a Windows Kernel Driver](./Fuzzing-A-Windows-Kernel-Driver)
+>>>>>>> 9807f4e (Remove md extensions)
 
 
 ## Conventions
