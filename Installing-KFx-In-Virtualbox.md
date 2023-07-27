@@ -14,6 +14,6 @@ As of last update, the VirtualBox versions used in this tutorial are:
 
 Select your host operating system from the list:
 
-- [Windows](./Installing-Kfx-In-Virtualbox-Windows-Host)
-- [Linux](./Installing-Kfx-In-Virtualbox-Windows-Host)
-- [MacOS](./Installing-Kfx-In-Virtualbox-Macos-Host)
+- [Windows](./Installing-KFx-In-A-VirtualBox-Windows-Host)
+- [Linux](./Installing-KFx-In-A-VirtualBox-Windows-Host)
+- [MacOS](./Installing-KFx-In-A-VirtualBox-Macos-Host)
